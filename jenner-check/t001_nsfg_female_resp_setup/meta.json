@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_nsfg_female_resp_setup",
+  "source_file": "2015_2017_FemRespSetup.sas",
+  "source_blob_sha": "946c4a1ee25ca51365b5cd310b2ee459d14762bc",
+  "source_commit": "e500388dfbe074096f1bc068543c23ad88502193",
+  "notes": "NSFG 2015-2017 female respondent setup (INFILE/INPUT/LABEL/LENGTH). Autoexec writes a 3-record fixed-width sample file; INFILE and LIBNAME paths redirected to relative; inner quotes in 98 LABEL strings doubled."
+}
