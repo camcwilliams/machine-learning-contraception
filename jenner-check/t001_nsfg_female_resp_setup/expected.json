@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-15T07:15:54.745358Z",
+  "_captured_run_id": "r_0497e6eed5ce4115a1c83a837f9e07b3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: 3 records were read from the infile '2015_2017_FemRespData.dat'.",
+    "NOTE: The data set WORK.DATA1 has 3 observations and 3024 variables.",
+    "NOTE: The data set DITTO.NSFG2015_2017 has 3 observations and 3024 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
